@@ -1,0 +1,1 @@
+The M-Pesa Transaction Analyzer is a comprehensive software application designed to help users (individuals and businesses) analyze, track, and gain insights from their M-Pesa mobile money transactions.
